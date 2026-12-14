@@ -1,0 +1,43 @@
+{
+ "generatedAt": "2026-12-14T15:32:19.670Z",
+ "source": {
+  "datasetTitle": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+  "datasetVersion": "2.0",
+  "license": "Creative Commons Attribution",
+  "licenseUrl": "http://www.opendefinition.org/licenses/cc-by",
+  "resourceName": "TheoryExamHE-DATA.xlsx",
+  "resourceLastModified": "2021-12-05T15:55:03.264408",
+  "datasetUrl": "https://data.gov.il/he/datasets/ministry_of_transport/tqhe",
+  "total": 1802
+ },
+ "totalRecords": 1802,
+ "rejected": [
+  {
+   "id": "q0907",
+   "reasons": [
+    "תמונה חסרה (כתובת לא תקינה)"
+   ]
+  }
+ ],
+ "duplicates": [],
+ "warnings": [],
+ "accepted": 1801,
+ "byLicense": {
+  "1": 1127,
+  "B": 1272,
+  "A": 1155,
+  "A1": 0,
+  "A2": 0,
+  "C1": 1385,
+  "C": 1314,
+  "D": 1316
+ },
+ "byCategory": {
+  "חוקי התנועה": 901,
+  "תמרורים": 391,
+  "בטיחות": 399,
+  "הכרת הרכב": 110
+ },
+ "withImages": 596,
+ "signs": 263
+}

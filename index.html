@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Theory Pro – לימוד תאוריה לנהיגה</title>
+  <meta name="description" content="אפליקציה ללימוד תאוריה לרישיון נהיגה B על בסיס מאגר השאלות הרשמי של משרד התחבורה: סימולציות, תרגול לפי נושאים, תמרורים, מחברת טעויות ולמידה אדפטיבית.">
+  <meta name="theme-color" content="#2563EB">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>
+    // החלת מצב כהה לפני הציור הראשון למניעת הבהוב
+    try {
+      var s = JSON.parse(localStorage.getItem('theorypro:settings') || '{}');
+      var dark = s.theme === 'dark' || ((!s.theme || s.theme === 'system') && matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      if (s.fontScale) document.documentElement.style.setProperty('--font-scale', s.fontScale);
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#view">דילוג לתוכן הראשי</a>
+  <div class="app-shell">
+    <nav class="side-nav" aria-label="ניווט ראשי">
+      <a class="brand" href="#/home"><span class="brand-mark"><i data-lucide="car-front" aria-hidden="true"></i></span>Theory Pro</a>
+      <div id="side-links"></div>
+      <div class="nav-foot">מבוסס על מאגר השאלות הרשמי של משרד התחבורה (CC-BY)</div>
+    </nav>
+    <div class="main">
+      <header class="topbar">
+        <a class="brand" href="#/home"><span class="brand-mark"><i data-lucide="car-front" aria-hidden="true"></i></span>Theory Pro</a>
+        <span class="spacer"></span>
+        <div class="row" id="topbar-stats" style="gap:6px"></div>
+      </header>
+      <main id="view" tabindex="-1">
+        <div class="loading" role="status"><div class="spinner"></div><div>טוען את מאגר השאלות…</div></div>
+      </main>
+    </div>
+  </div>
+  <nav class="bottom-nav" id="bottom-nav" aria-label="ניווט ראשי"></nav>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <div class="sr-only" id="sr-live" aria-live="polite" aria-atomic="true"></div>
+  <noscript><p style="padding:20px">יש להפעיל JavaScript כדי להשתמש באפליקציה.</p></noscript>
+  <script src="assets/vendor/lucide.min.js"></script>
+  <script src="assets/vendor/chart.umd.min.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

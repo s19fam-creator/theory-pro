@@ -1,0 +1,25 @@
+{
+ "generatedAt": "2026-12-14T19:46:29.668Z",
+ "signs": 289,
+ "extractionProblems": [],
+ "byPart": {
+  "1": 56,
+  "2": 31,
+  "3": 10,
+  "4": 43,
+  "5": 16,
+  "6": 41,
+  "7": 33,
+  "8": 21,
+  "9": 38
+ },
+ "links": {
+  "answer": 57,
+  "image": 129,
+  "manual": 52,
+  "none": 25
+ },
+ "unresolved": [],
+ "signsWithQuestions": 178,
+ "questionImages": 263
+}
